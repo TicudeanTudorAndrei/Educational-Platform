@@ -48,6 +48,8 @@ EdThink follows a **MERN architecture**
 - **Authentication:** JWT + password hashing  
 - **AI Integration:** OpenAI API  
 
+![Architecture](images/architecture.jpg)
+
 Frontend communicates with the backend via REST APIs, while the AI chatbot is integrated as a dedicated service
 
 ---
@@ -68,3 +70,10 @@ This project was developed for **educational and learning purposes**, focusing o
 - REST API design
 - Database modeling
 - AI integration in web applications
+
+---
+
+## Note
+
+In order to work locally, the project needs a .env file that contains the DATABASE_URL and JWT_SECRET (secret key for JWT), and the API_KEY for the HuggingFace model of choice (can be changed).
+
