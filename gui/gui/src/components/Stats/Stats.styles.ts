@@ -1,0 +1,157 @@
+import { CSSProperties } from "react";
+
+const styles: { [key: string]: CSSProperties } = {
+  // default styles for header, main panel, footer
+  container: {
+    display: "flex",
+    flexDirection: "column",
+    justifyContent: "center",
+    alignItems: "center",
+    height: "100vh",
+    width: "100vw",
+    backgroundImage: 'url("/op_img.png")',
+    backgroundSize: "cover",
+    backgroundPosition: "center",
+    margin: 0,
+  },
+  header: {
+    width: "100%",
+    display: "flex",
+    alignItems: "center",
+    justifyContent: "space-between",
+    padding: "1rem 2rem",
+    backgroundColor: "rgba(0, 0, 0, 0.85)",
+    color: "#fff",
+    position: "relative",
+    top: 0,
+    left: 0,
+    zIndex: 1000,
+    height: "80px",
+    boxSizing: "border-box",
+  },
+  logoContainer: {
+    display: "flex",
+    alignItems: "center",
+    gap: "1rem",
+    textDecoration: "none",
+  },
+  logoImg: {
+    height: "4rem",
+    width: "4rem",
+  },
+  brandText: {
+    fontSize: "2rem",
+    fontWeight: 700,
+    display: "flex",
+  },
+  ed: {
+    color: "#ff6600",
+    fontWeight: "bold",
+  },
+  think: {
+    color: "#fff",
+    fontWeight: "bold",
+  },
+  searchBar: {
+    display: "flex",
+    alignItems: "center",
+    backgroundColor: "#e66a2c",
+    borderRadius: "20px",
+    overflow: "hidden",
+    height: "45px",
+    margin: "0 1.5rem",
+    width: "500px",
+  },
+  searchInput: {
+    padding: "0 1rem",
+    border: "none",
+    outline: "none",
+    fontSize: "1.1rem",
+    width: "500px",
+    color: "#fff",
+    backgroundColor: "#e66a2c",
+    fontWeight: "bold",
+  },
+  searchButton: {
+    padding: "0 1rem",
+    backgroundColor: "#e66a2c",
+    border: "none",
+    color: "#fff",
+    cursor: "pointer",
+    fontSize: "1.25rem",
+  },
+  navLinks: {
+    display: "flex",
+    gap: "3rem",
+    fontWeight: 600,
+    fontSize: "2rem",
+  },
+  navLink: {
+    color: "#fff",
+    textDecoration: "none",
+    padding: "0.5rem 1rem",
+    transition: "color 0.2s ease",
+    fontSize: "2rem",
+    fontWeight: "bold",
+    backgroundColor: "#000",
+  },
+  panel: {
+    height: "90%",
+    width: "90%",
+    display: "flex",
+    flexDirection: "column",
+    justifyContent: "flex-start",
+    alignItems: "center",
+    padding: "2rem",
+    borderRadius: "8px",
+    boxShadow: "0 4px 8px rgba(0, 0, 0, 0.1)",
+  },
+  footer: {
+    position: "relative",
+    bottom: "0",
+    width: "100%",
+    textAlign: "center",
+    color: "#fff",
+    fontSize: "0.85rem",
+    textShadow: "1px 1px 2px rgba(0, 0, 0, 0.7)",
+    backgroundColor: "rgba(0, 0, 0, 0.85)",
+    padding: "0.4rem 0",
+    fontWeight: "bold",
+  },
+  
+  // page-specific styles
+  
+  studentList: {
+    listStyleType: "none",
+    padding: "0.5rem",
+    color: "#fff",
+    fontSize: "1rem",
+    backgroundColor: "#e66a2c",
+    fontWeight: "bold",
+    borderRadius: "10px",
+    overflowY: "auto",
+    boxShadow: "0 4px 10px rgba(0, 0, 0, 0.2)",
+    scrollbarWidth: "auto",
+  },
+  
+  studentItem: {
+    backgroundColor: "#1c1c1c",
+    marginBottom: "4px",
+    padding: "12px 16px",
+    borderRadius: "10px",
+    color: "#fff",
+    display: "flex",
+    flexDirection: "column",
+  },
+  
+  title: {
+    fontSize: "1.8rem",
+    marginBottom: "15px",
+    fontWeight: "bold",
+    color: "#fff",
+    textShadow: "1px 1px 3px rgba(0, 0, 0, 0.7)",
+  },
+  
+};
+
+export default styles;
